@@ -8,7 +8,7 @@ Paste links (YouTube, Instagram and the other sites that yt-dlp knows), a YouTub
 
 ## Download
 
-`LightTranscribe-v*-win64.zip` from [Releases](https://github.com/LightSuite/LightTranscribe/releases/latest): extract it and run `LightTranscribe.exe`. The exe is not signed, so SmartScreen can show a warning the first time. The ZIP has its `.sha256` to check it.
+`LightTranscribe-v*-win64.zip` from [Releases](https://github.com/j0KZ/LightTranscribe/releases/latest): extract it and run `LightTranscribe.exe`. The exe is not signed, so SmartScreen can show a warning the first time. The ZIP has its `.sha256` to check it.
 
 It needs Windows 10 or 11 of 64 bits, and disk for the engines: 1.8 GB with an NVIDIA card, 0.6 GB without.
 
